@@ -56,12 +56,13 @@ tambahkan
         $values = Redis::rpush('kota', "Madura");
         $values = Redis::rpush('kota', "Mojokerto");   
     }
-``
+```
 
 kemudian kita buat controller
 ```
 php artisan make:controller KotaController
-``
+```
+
 tambahkan ke file KotaController.php
 
 ```
